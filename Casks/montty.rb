@@ -1,6 +1,6 @@
 cask "montty" do
-  version "0.6.3"
-  sha256 "a34e18beb3616a8e03763c82c642befbd381fa091ca3a2c801a31f3f3216cbed"
+  version "0.6.4"
+  sha256 "26124570388d8eba6f6b88997df47a6a33e70c1602a1c001cec6a184a51904c1"
 
   url "https://github.com/tednaleid/montty/releases/download/#{version}/montty-#{version}.dmg"
   name "Montty"
